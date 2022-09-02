@@ -1,5 +1,5 @@
 ![CombinationMark1](https://user-images.githubusercontent.com/62545992/172627175-a494afbf-3600-460b-aea8-6cf988dcdc90.png)
-# Welcome to Alteruna Multiplayer Wiki!
+# Welcome to Alteruna Multiplayer Wiki! (Draft)
 
 ## What is Alteruna Multiplayer?
 Alteruna Multiplayer is a platform- and application-independent, scalable, high performance and packaged all-in-one solution for developing, deploying and running multiplayer applications.
