@@ -42,7 +42,7 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
-        // Only let input affect avatar if it belongs to me
+        // Only let input affect the avatar if it belongs to me
         if (_avatar.IsMe)
         {
             // In this example, we set the color every frame for clarity
