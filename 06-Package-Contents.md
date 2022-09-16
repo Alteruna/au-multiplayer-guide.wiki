@@ -3,11 +3,11 @@
 ### Room Menu
 The ``RoomMenu`` prefab contains a menu shows a list of all the Rooms available to the registered license and ApplicaitonID. 
 
-To start and automatically join a new Room, click the ``Start`` button next to it.
+To start and join a new Room, click the ``Start`` button.
 
 To join a Room, click the ``Join`` button next to it.
 
-![image](https://user-images.githubusercontent.com/62545992/172629332-9969c767-342b-46fe-8b7a-3b2d5cad17c0.png)<br><sub>Figure 6.1: Playroom Finder</sub>
+![image](https://user-images.githubusercontent.com/62545992/190648039-a1019bc3-b1f3-46bf-a664-dca7f1c07a58.png)
 
 Whenever you want to leave a Room, click the ``Leave`` button in the Room Menu.
 
