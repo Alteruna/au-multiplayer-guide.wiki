@@ -45,7 +45,7 @@ public class PlayerController : MonoBehaviour
         // Only let input affect the avatar if it belongs to me
         if (_avatar.IsMe)
         {
-            // In this example, we set the color every frame for clarity
+            // Set the avatar representing me to be green
             _renderer.color = Color.green;
 
             // Get the horizontal and vertical axis.
