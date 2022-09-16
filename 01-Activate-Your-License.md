@@ -10,12 +10,13 @@ To generate a GUID for the application, use the “Generate New Application ID�
 <br><sub>Figure 1.1</sub></br>
 
 ### Register Your License Key ###
-To connect to the Alteruna Multiplayer service you need to register your license. Open the “Register License” window located in the Tools > Alteruna > Register License menu. 
+To connect to the Alteruna Multiplayer service you need to register your license. Open the “Register License” window located in the Tools > Alteruna > Register License menu.
+
 ![image](https://user-images.githubusercontent.com/62545992/190640531-3bd5f8ec-66fd-400b-9f2d-628b79555ed7.png)
 <br><sub>Figure 1.2</sub></br>
 
 Enter your license key in the window that appears and then click on the “Register” button.
-<br>
+
 ![image](https://user-images.githubusercontent.com/62545992/172616187-36ee4e51-fbe9-465e-9a83-426e2aeb0572.png)
 <br><sub>Figure 1.3</sub></br>
 
