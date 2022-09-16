@@ -76,7 +76,7 @@ We can put our Player prefab that we made earlier in the ``Avatar Prefab to spaw
 Now, when we or someone else joins a Room, an instance of the Player prefab will be spawned and only accept input from the User it represents!
 
 ## Test it
-To test that our game works, add the ``RoomMenu`` prefab into your scene so that we can join a room easily. The prefab is located in ``Trinity > Prefabs > RoomMenu``
+To test that our game works, add the ``RoomMenu`` prefab into your scene so that we can join a room easily. The prefab is located in ``Tools > Alteruna > Prefabs > RoomMenu``
 
 ![image](https://user-images.githubusercontent.com/90312525/172859068-f35245a3-95d0-49fa-b225-f01ce518a583.png)
 
