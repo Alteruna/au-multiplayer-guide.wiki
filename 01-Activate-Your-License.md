@@ -15,7 +15,7 @@ To connect to the Alteruna Multiplayer service you need to register your license
 <br><sub>Figure 1.2</sub></br>
 
 Enter your license key in the window that appears and then click on the “Register” button.
-
+<br>
 ![image](https://user-images.githubusercontent.com/62545992/172616187-36ee4e51-fbe9-465e-9a83-426e2aeb0572.png)
 <br><sub>Figure 1.3</sub></br>
 
