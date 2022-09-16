@@ -81,7 +81,7 @@ To test that our game works, add the ``RoomMenu`` prefab into your scene so that
 ![image](https://user-images.githubusercontent.com/90312525/172859068-f35245a3-95d0-49fa-b225-f01ce518a583.png)
 
 
-Then, build and run the game. Now, if you start the game and join the same Room on 2 instances at the same time, you should see 2 of our Player objects but only be able to control the green one!
+Then, build and run the game. Now, if you start the game and join the same Room on two instances at the same time, you should see two of our Player objects but only be able to control the green one!
 
 It should look something like this:
 
