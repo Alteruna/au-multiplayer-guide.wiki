@@ -23,7 +23,11 @@ The Synchronizables that come with the package are:
 - ``ExampleSynchronizable`` - A fully commented example of how a Synchronizable works, and how it can look. It can also be seen [here](https://github.com/Alteruna/au-multiplayer-wiki/wiki/04-Synchronizables#how-do-i-build-my-own-synchronizable)
 - ``TransformSynchronizable`` - A Synchronizable that keeps transform data (position/rotaiton/scale) synchronized between all Users in the Room.
 - ``RigidbodySynchronizable``/``Rigidbody2DSynchronizable`` - Synchronizables that synchronizes physics behavior between all Users in the Room.
-- ``SpawnerSynchronizable`` - A Synchronizable that can spawn objects into the world for all Users in the Room at once.
 
+## Utility
+- ``Spawner`` - A component that can be used to spawn objects into the world for all Users in the Room at once.
+
+<!--
 ## Tools
 *COMING SOON*
+-->
