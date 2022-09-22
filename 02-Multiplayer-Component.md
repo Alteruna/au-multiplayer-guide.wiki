@@ -11,7 +11,7 @@ The component looks like this:
 ### Application ID ###
 In order for applications to discover and exchange application state with other running instances on the network, each application must be assigned a unique Global Unique Identifier (GUID). This is what we refer to as the Application ID. The application ID acts as a filter and allows your application to solely discover and connect to other instances of the same application.
 
-You can Generate a new Application ID by pressing the ``Generate Application ID`` button. <br>*Keep in mind that re-generating your Application ID will require you to re-register your license as it is bound to a specific Application ID.*</br>
+You can Generate a new Application ID by pressing the ``Generate Application ID`` button. <br></br>
 
 ### What is Log Level? ###
 You can choose to decide the severity log level of output from Alteruna Multiplayer. The log level defines the least level of output you wish to get from the framework and acts as a log message filter. Anything with the chosen severity grade and below will pass through the filter and get logged in Unity’s console. During development, common practice is to keep the log level at Debug. This will effectively force Alteruna Multiplayer to log all messages to Unity’s console. During deployment, a severity grade of Error or None is recommended for performance.
