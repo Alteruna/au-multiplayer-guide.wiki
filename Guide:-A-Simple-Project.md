@@ -2,7 +2,7 @@ In this part, we are going to make a simple example in order to understand spawn
 All source code is available.
 
 ## Setup
-Information such as links and license agreements is available on the Alteruna discord server.
+Information and additional resources are available on the Alteruna discord server.
 
 Create a new 2D project in Unity (Unity 2020.3 or later) and follow the guides [Get Alteruna Multiplayer](https://github.com/Alteruna/au-multiplayer-wiki/wiki/00-Get-Alteruna-Multiplayer) and [Identify Your Application](https://github.com/Alteruna/au-multiplayer-wiki/wiki/01-Identify-Your-Application).
 
