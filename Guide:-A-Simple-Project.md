@@ -4,7 +4,7 @@ All source code is available.
 ## Setup
 Information such as links and license agreements is available on the Alteruna discord server.
 
-Create a new 2D project in Unity (Unity 2020.3 or later) and follow the guides [Get Alteruna Multiplayer](https://github.com/Alteruna/au-multiplayer-wiki/wiki/00-Get-Alteruna-Multiplayer) and [Activate Your License](https://github.com/Alteruna/au-multiplayer-wiki/wiki/01-Activate-Your-License).
+Create a new 2D project in Unity (Unity 2020.3 or later) and follow the guides [Get Alteruna Multiplayer](https://github.com/Alteruna/au-multiplayer-wiki/wiki/00-Get-Alteruna-Multiplayer) and [01 Identify Your Application](https://github.com/Alteruna/au-multiplayer-wiki/wiki/01-Identify-Your-Application).
 
 ## Setup the Multiplayer Component
 - Create an empty GameObject in the scene.
