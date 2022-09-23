@@ -7,3 +7,6 @@ Our main goal has been to introduce an easy to use multiplayer tool for Unity. A
 
 ## Get Started
 Firstly, read through Sections 00 -> 06 in order to get familiar with and setup Alteruna Mulitplayer. To get started with your first simple multiplayer project, follow the tutorial in [Guide: A Simple Project](https://github.com/Alteruna/au-multiplayer-wiki/wiki/Guide:-A-Simple-Project)
+
+## Discord
+Join the (Alteruna Discord server)[https://discord.gg/QT8KTe2Hzk] to find additional resources and other developers to chat with!
