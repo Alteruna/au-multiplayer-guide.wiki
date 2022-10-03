@@ -1,0 +1,55 @@
+# Reader Methods
+
+
+
+
+## Methods
+<table>
+<tr>
+<td><a href="M_Alteruna_Reader_ReadBool">ReadBool</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_Reader_ReadByte">ReadByte</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_Reader_ReadByteArray">ReadByteArray</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_Reader_ReadFloat">ReadFloat</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_Reader_ReadInt">ReadInt</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_Reader_ReadString">ReadString</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_Reader_ReadUint">ReadUint</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_Reader_ReadUshort">ReadUshort</a></td>
+<td> </td></tr>
+</table>
+
+## Extension Methods
+<table>
+<tr>
+<td><a href="M_Alteruna_UnityReader_ReadColor">ReadColor</a></td>
+<td><br />(Defined by <a href="T_Alteruna_UnityReader">UnityReader</a>)</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityReader_ReadQuaternion">ReadQuaternion</a></td>
+<td><br />(Defined by <a href="T_Alteruna_UnityReader">UnityReader</a>)</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityReader_ReadVector2">ReadVector2</a></td>
+<td><br />(Defined by <a href="T_Alteruna_UnityReader">UnityReader</a>)</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityReader_ReadVector3">ReadVector3</a></td>
+<td><br />(Defined by <a href="T_Alteruna_UnityReader">UnityReader</a>)</td></tr>
+</table>
+
+## See Also
+
+
+#### Reference
+<a href="T_Alteruna_Reader">Reader Class</a>  
+<a href="N_Alteruna">Alteruna Namespace</a>  
