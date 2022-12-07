@@ -47,6 +47,7 @@ The data types currently supported by Alteruna Multiplayer for a procedure param
 * uint
 * short
 * ushort
+* float
 * string
 * byte
 * byte array
