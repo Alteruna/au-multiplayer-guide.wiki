@@ -37,7 +37,7 @@ After it has been registered it can be invoked by using the ``InvokeRemoteProced
 
 The InvokeRemoteProcedure method can be supplied with a ProcedureParameters argument allowing data to be passed to the procedure being executed on other clients. The method can also be given either a specific UserID of any user within the room to execute the procedure on that client specifically, or be given [`UserId.All`](https://github.com/Alteruna/au-multiplayer-api-docs/wiki/T_Alteruna_UserId) to execute the procedure on all other clients within the room.
 
-### A alternative to `ProcedureParameters`,
+### An alternative to `ProcedureParameters`,
 is to use the `Reader` and `Writer` by implementing `Alteruna.Trinity.ISerializable`.
 
 ```csharp
