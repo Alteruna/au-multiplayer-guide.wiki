@@ -1,4 +1,4 @@
-- In this part, we are going to make a simple example in order to understand spawning of players, controller their position and synchronize their transforms.
+- In this part, we will go through how to set up a project with Alteruna, how spawning works, and how to sync transforms between players.
 
 ## Setup
 Information and additional resources are available on the [Alteruna Discord server](https://discord.gg/QT8KTe2Hzk).
