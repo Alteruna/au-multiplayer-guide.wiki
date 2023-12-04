@@ -1,10 +1,11 @@
-- In this part, we are going to make a simple example in order to understand spawning of players, controller their position and synchronize their transforms. 
-All source code is available.
+- In this part, we are going to make a simple example in order to understand spawning of players, controller their position and synchronize their transforms.
 
 ## Setup
 Information and additional resources are available on the [Alteruna Discord server](https://discord.gg/QT8KTe2Hzk).
 
 Create a new 2D project in Unity (Unity 2020.3 or later) and follow the guides [Get Alteruna Multiplayer](https://github.com/Alteruna/au-multiplayer-wiki/wiki/00-Get-Alteruna-Multiplayer) and [Identify Your Application](https://github.com/Alteruna/au-multiplayer-wiki/wiki/01-Identify-Your-Application).
+<br><br>
+
 
 ## Setup the Multiplayer Component
 - Create an empty GameObject in the scene.
@@ -12,68 +13,70 @@ Create a new 2D project in Unity (Unity 2020.3 or later) and follow the guides [
 ![image](https://user-images.githubusercontent.com/90312525/172847475-daf52837-d22b-4bde-8451-d379ef354d47.png)
 
 - Add the ``Multiplayer Component`` to the object.
+<img src="https://github.com/Alteruna/au-multiplayer-guide/assets/152171730/eade2e55-ad93-4329-b15f-258653459f1c" width="350"/>
+<img src="https://github.com/Alteruna/au-multiplayer-guide/assets/152171730/4e8a48a6-3965-4432-a7fa-aa87e329bf3f" width="350"/>
+<br><br>
 
-<img src="https://user-images.githubusercontent.com/90312525/172847506-2e353399-6a1c-41a3-b80e-daf130b96891.png" width="300"/>
-<img src="https://user-images.githubusercontent.com/90312525/172847744-13d3d1e6-a186-45bf-b58a-675a4eb75050.png" width="300"/>
 
 ## Create Player Avatar
 - Create an object to represent the player. In this example we will make a ``2D Object > Sprites > Square``.
 - Add an ``Avatar`` component.
-- Add a ``TransformSynchronizable`` component.
+- Add a ``TransformSynchronizable2D`` component.
 
 To control the Player, we need to create a controller component for it and then add it to our Player object.
 In this example we will make a simple version of a player controller which looks like this:
 
 ```cs
-public class PlayerController : MonoBehaviour
+public class PlayerController : CommunicationBridge
 {
     public float Speed = 10.0f;
     public float RotationSpeed = 180.0f;
 
-    private Alteruna.Avatar _avatar;
     private SpriteRenderer _renderer;
 
-    void Start()
+    public override void Possessed(bool isPossessor, User user)
     {
-        // Get components
-        _avatar = GetComponent<Alteruna.Avatar>();
-        _renderer = GetComponent<SpriteRenderer>();
+        enabled = isPossessor;
+        
+        if (isPossessor)
+        {
+            _renderer = GetComponent<SpriteRenderer>();
+            // Set the color sprite representing me to be green
+            _renderer.color = Color.green;
+        }
     }
 
+    // Only runs when possessed by me.
     void Update()
     {
-        // Only let input affect the avatar if it belongs to me
-        if (_avatar.IsMe)
-        {
-            // Set the avatar representing me to be green
-            _renderer.color = Color.green;
+        // Get the horizontal and vertical axis.
+        float _translation = Input.GetAxis("Vertical") * Speed;
+        float _rotation = -Input.GetAxis("Horizontal") * RotationSpeed;
 
-            // Get the horizontal and vertical axis.
-            float _translation = Input.GetAxis("Vertical") * Speed;
-            float _rotation = -Input.GetAxis("Horizontal") * RotationSpeed;
+        _translation *= Time.deltaTime;
+        _rotation *= Time.deltaTime;
 
-            _translation *= Time.deltaTime;
-            _rotation *= Time.deltaTime;
-
-            transform.Translate(0, _translation, 0, Space.Self);
-            transform.Rotate(0, 0, _rotation);
-        }
+        transform.Translate(0, _translation, 0, Space.Self);
+        transform.Rotate(0, 0, _rotation);
     }
 }
 ```
-
-Handles Input (only affect avatar in isMe) and decorate cube (green if isMe)
+<br>
 
 ## Spawn Player Avatar when joining a Room
 To use our newly created Player object in our game, we must first save it as a prefab.
 Once we have a player prefab, we can hook it up to the Multiplayer Component to be automatically spawned when we or someone else joins the Room.
 
-First, check the box in the ``Avatar`` settings on the Multiplayer Component named ``Automatically Spawn Avatar``, this will open up more options.
-We can put our Player prefab that we made earlier in the ``Avatar Prefab to spawn`` property, and any other object from the scene in the ``AvatarSpawnLocation`` property.
+First, in the Multiplayer Component, change the `Spawn Avatar` dropdown value to `Spawn On Join`. This will open up more options.
+Put the Player prefab that we made earlier in the ``Avatar Prefab to spawn`` property.
+Finally, create a new empty GameObject and place it somewhere in front of the camera. Select this GameObject in the ``AvatarSpawnLocation`` property and new players will spawn at the same location.
 
-![image](https://user-images.githubusercontent.com/90312525/172854336-7f250553-bca2-46d7-a987-5f8a71b9c879.png)
+![image](https://github.com/Alteruna/au-multiplayer-guide/assets/152171730/d250a939-e1f0-4e89-9d19-ef6f03d03cc6.png)
+
 
 Now, when we or someone else joins a Room, an instance of the Player prefab will be spawned and only accept input from the User it represents!
+<br><br>
+
 
 ## Test it!
 To test that our game works, add the ``RoomMenu`` prefab into your scene so that we can join a room easily. The prefab is located in ``Alteruna > Prefabs > RoomMenu``
