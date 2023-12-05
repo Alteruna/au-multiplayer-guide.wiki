@@ -2,7 +2,7 @@
 
 ## Setup
 
-Create a new 2D project in Unity (Unity 2020.3 or later) and follow the guides [Get Alteruna Multiplayer](https://github.com/Alteruna/au-multiplayer-wiki/wiki/00-Get-Alteruna-Multiplayer) and [Identify Your Application](https://github.com/Alteruna/au-multiplayer-wiki/wiki/01-Identify-Your-Application).
+Create a new 2D project in Unity (Unity 2020.3 or later) and follow the guides [00 Get Alteruna Multiplayer](https://github.com/Alteruna/au-multiplayer-wiki/wiki/00-Get-Alteruna-Multiplayer) and [01 Identify Your Application](https://github.com/Alteruna/au-multiplayer-wiki/wiki/01-Identify-Your-Application).
 
 More information and additional resources are available on the [Alteruna Discord server](https://discord.gg/QT8KTe2Hzk).
 <br><br>
