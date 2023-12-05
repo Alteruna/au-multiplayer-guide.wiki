@@ -24,7 +24,7 @@ More information and additional resources are available on the [Alteruna Discord
 - Add an ``Avatar`` component.
 - Add a ``TransformSynchronizable2D`` component.
 
-To control the Player, we need to create a controller component for it and then add it to our Player object.
+To control the Player, we need to create a controller component and then add it to our Player object.
 In this example we will make a simple version of a player controller which looks like this:
 
 ```cs
