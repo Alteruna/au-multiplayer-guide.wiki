@@ -23,7 +23,7 @@ You can choose to decide the severity log level of output from Alteruna Multipla
 - A User can only be in one bucket at a time. 
 - Network traffic can be regulated separately to separate Buckets by sending data to different people at different rates.
 
-This display shows the current state of all the Buckets in the project.
+This display shows the current state of all the buckets in the project.
 
 ![image](https://user-images.githubusercontent.com/90312525/172623606-1accb3f4-3294-426b-a59d-7778c9d5a033.png)
 <br><sub>Figure 2.2</sub>
