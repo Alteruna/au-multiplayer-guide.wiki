@@ -1,4 +1,4 @@
-### Generate Application ID ###
+## Generate Application ID ##
 In order for applications to discover and exchange application state with other running instances on the network, each application must be assigned a Global Unique Identifier (GUID). This is what we refer to as the Application ID. The application ID acts as a filter and allows your application to solely discover and connect to other instances of the same application.
 
 To generate a GUID for the application, use the “Generate New Application ID” button in the Multiplayer Component Inspector (Figure 1.1).
