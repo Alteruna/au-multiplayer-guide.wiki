@@ -16,17 +16,17 @@ You can Generate a new Application ID by pressing the ``Generate Application ID`
 ### What is Log Level? ###
 You can choose to decide the severity log level of output from Alteruna Multiplayer. The log level defines the least level of output you wish to get from the framework and acts as a log message filter. Anything with the chosen severity grade and below will pass through the filter and get logged in Unity’s console. During development, common practice is to keep the log level at Debug. This will effectively force Alteruna Multiplayer to log all messages to Unity’s console. During deployment, a severity grade of Error or None is recommended for performance.
 
-### Buckets ###
-This shows you the current state of all the Buckets in the project.
-
-![image](https://user-images.githubusercontent.com/90312525/172623606-1accb3f4-3294-426b-a59d-7778c9d5a033.png)
-<br><sub>Figure 2.2</sub>
+### What is a bucket? ###
 
 #### What is a bucket? ####
 - A bucket is a list of Users in the Room. 
 - A User can only be in one bucket at a time. 
 - Network traffic can be regulated separately to separate Buckets by sending data to different people at different rates.
 
+This shows you the current state of all the Buckets in the project.
+
+![image](https://user-images.githubusercontent.com/90312525/172623606-1accb3f4-3294-426b-a59d-7778c9d5a033.png)
+<br><sub>Figure 2.2</sub>
 ### Avatar ###
 This menu can be used to automatically spawn Avatars to represent each User in a Room.
 
