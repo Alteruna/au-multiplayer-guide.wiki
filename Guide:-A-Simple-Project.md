@@ -65,7 +65,7 @@ public class PlayerController : CommunicationBridge
 <br>
 
 ## Spawn Player Avatar when joining a Room
-To use our newly created Player object in our game, we must first save it as a prefab.
+To use the newly created Player object in our game, we must first save it as a prefab.
 Once we have a player prefab, we can hook it up to the Multiplayer Component to be automatically spawned when we or someone else joins the Room.
 
 First, in the Multiplayer Component, change the `Spawn Avatar` dropdown value to `Spawn On Join`. This will open up more options.
