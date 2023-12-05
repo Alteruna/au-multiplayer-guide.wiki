@@ -79,13 +79,13 @@ Now, when we or someone else joins a Room, an instance of the Player prefab will
 <br><br>
 
 
-## Test it!
-To test that our game works, add the ``RoomMenu`` prefab into your scene so that we can join a room easily. The prefab is located in ``Alteruna > Prefabs > RoomMenu``
+## Test the game!
+To test that our game works, add the ``RoomMenu`` prefab into the scene so that we can join a room easily. The prefab is located in ``Alteruna > Prefabs > RoomMenu``
 
 ![image](https://user-images.githubusercontent.com/62545992/190648039-a1019bc3-b1f3-46bf-a664-dca7f1c07a58.png)
 
 
-Then, build and run the game. Now, if you start the game and join the same Room on two instances at the same time, you should see two of our Player objects but only be able to control the green one!
+Then, build and run the game! Now, if we start the game and join the same Room on two instances at the same time, we should see two of our Player objects but only be able to control the green one!
 
 It should look something like this:
 
