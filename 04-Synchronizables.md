@@ -57,6 +57,8 @@ public class ExampleSynchronizable : Synchronizable
 ````
 <sub>Code snippet.1 shows an example of a custom Synchronizable that is included in the Unity package.</sub>
 
+### Example walkthrough ###
+
 The ExampleSynchronizable has a floating point variable that it wishes to synchronize between users.
 
 The first step is to inherit from Alteruna.Synchronizable. The Synchronizable base class enables developers to rapidly implement custom synchronization of any data type.
