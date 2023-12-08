@@ -8,7 +8,7 @@ You can inspect the assigned UniqueID in the inspector window for all objects th
 ![image](https://user-images.githubusercontent.com/62545992/172623881-6bf8c2d9-d55d-449d-beaa-1bb0b9cb8b22.png)<br><sub>Figure 4.1</sub>
 
 ## How do I build my own Synchronizable? ##
-Alteruna Multiplayer supports synchronization of virtually any data type or user-defined class as long as they can be serialized as a stream of bytes. Alteruna Multiplayer provides a framework for reading and writing the most common primitive data types in C#. It does support sending a series of bytes which open up for more complex data types to be synchronized as well.
+Alteruna Multiplayer supports synchronization of virtually any data type or user-defined class as long as they can be serialized as a stream of bytes. Alteruna Multiplayer provides a framework for reading and writing the most common primitive data types in C#. Sending data in a series of bytes, opens up for more complex data types to be synchronized as well.
 
 Here is a detailed example of a Synchronizable.
 
