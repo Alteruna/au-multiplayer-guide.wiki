@@ -1,7 +1,7 @@
 ## Prefabs
 
 ### Room Menu
-The ``RoomMenu`` prefab contains a menu shows a list of all the Rooms available to the registered license and ApplicaitonID. 
+The ``RoomMenu`` prefab contains a menu shows a list of all the Rooms available to the registered license and ApplicationID. 
 
 To start and join a new Room, click the ``Start`` button.
 
